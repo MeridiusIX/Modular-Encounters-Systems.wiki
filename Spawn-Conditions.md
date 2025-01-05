@@ -1373,7 +1373,7 @@ Below are the SpawnGroup tags are specific to Creature Spawning (you can also us
 |:----|:----|
 |Tag Format:|`[AllowedTerrainTypes:Value1,Value2,etc]`|
 |Description:| This tag allows you to specify what terrain types near the player are valid for spawning if `UseTerrainTypeValidation` is enabled.|
-|Allowed Values:|Any Voxel Material SubtypeId<br>Acceptable values can be found in VoxelMaterials_planetary.sbc Game File<br>If providing multiple values, use comma with no spaces as shown in `Tag Format`<br>`false`|
+|Allowed Values:|Any Voxel Material MaterialTypeName<br>Acceptable values can be found in VoxelMaterials_planetary.sbc Game File<br>If providing multiple values, use comma with no spaces as shown in `Tag Format`<br>`false`|
 |Default Value(s):|`none`|
 |Multiple Tag Allowed:|No|
 
