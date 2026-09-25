@@ -1,3 +1,6 @@
+# [Find the New Modular Encounters Wiki here!](https://meridiusix.github.io/Modular-Encounters-Systems/#Encounter-Guide)
+
+---
 # Welcome to the Modular Encounters Systems Wiki!
 
 This mod is a combination of the Modular Encounters Spawner and RivalAI frameworks. In this wiki you will find resources for several topics relating to configuring the mod settings, resources for building your own mods using this framework, and troubleshooting resources.
